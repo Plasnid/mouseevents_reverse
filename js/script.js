@@ -1,22 +1,30 @@
 
 // Assign our target ID to a variable for interactions
 let myBoxes = document.querySelector("#boxes");
+// the entire contents of the svg
 let boxContents;
-//
+
+//our box children are held here
 let orangeBox;
 let greenBox;
 let blueBox;
-//
+
+//our colour animations will be held here
 let orangeAnim;
 let blueAnim;
 let greenAnim;
-//
+
+//our spin animations will be held here
 let orangeSpinAnim;
 let blueSpinAnim;
 let greenSpinAnim;
 //
 console.log(myBoxes);
-myBoxes.addEventListener("load", function(){
+//listening to loading
+myBoxes.addEventListener("load", init);
+
+//what happens after loading occurs
+function init(){
   console.log("the boxes have loaded");
   boxContents = this.contentDocument;
   console.log(boxContents);
@@ -27,17 +35,8 @@ myBoxes.addEventListener("load", function(){
   orangeAnim = addColourFade(orangeBox);
   orangeSpinAnim = addSpinAnim(orangeBox);
   startMouseListeners(orangeBox, orangeAnim, orangeSpinAnim);
-  
-});
-function addColourFade(animEl){
-  let colAnim = gsap.to(animEl,{
-    duration: 2,
-    fill: "#fefefe",
-    paused: true
-  });
-  return colAnim;
-};
-
+}
+//adding mouse listeners
 function startMouseListeners(targEl, targAnim, targSpinAnim){
   targEl.addEventListener("mouseenter", function(){
   console.log("I like this cheese!");
@@ -51,6 +50,17 @@ targEl.addEventListener("mouseleave", function(){
     targSpinAnim.reverse();
   });
 }
+//adding animations
+//a colour animation
+function addColourFade(animEl){
+  let colAnim = gsap.to(animEl,{
+    duration: 2,
+    fill: "#fefefe",
+    paused: true
+  });
+  return colAnim;
+};
+//a motion animation
 function addSpinAnim(targEl){
   // Set transform origin to center
   gsap.set(targEl, {
