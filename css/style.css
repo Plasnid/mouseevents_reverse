@@ -1,0 +1,20 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+#wrapper {
+  width: 400px;
+  height: 400px;
+  border: 1px solid magenta;
+}
+
+/* turn mouse into pointer to show user it's interactive */
+.box:hover {
+  cursor: pointer;
+}
+
+#boxes{
+  width:50vw;
+  height: 50vh;
+}

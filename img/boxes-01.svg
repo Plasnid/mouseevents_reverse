@@ -1,0 +1,15 @@
+<svg id="boxes" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <title>boxes</title>
+  <g id="orangeBox">
+    <rect x="23.5" y="279.5" width="99" height="99" fill="#ff931e"/>
+    <path d="M122,280v98H24V280h98m1-1H23V379H123V279Z"/>
+  </g>
+  <g id="blueBox">
+    <rect x="150" y="279.5" width="99" height="99" fill="#3fa9f5"/>
+    <path d="M248.5,280v98h-98V280h98m1-1h-100V379h100V279Z"/>
+  </g>
+  <g id="greenBox">
+    <rect x="276.5" y="279.5" width="99" height="99" fill="#7ac943"/>
+    <path d="M375,280v98H277V280h98m1-1H276V379H376V279Z"/>
+  </g>
+</svg>
